@@ -1,0 +1,26 @@
+{
+  "serie": "dbgg",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 13762",
+  "extraido_em": "2026-12-01T02:51:46.427Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "a8e25b8180c2a68038a9339895cacb11848de29d741e7379d7cd56e46548ad0e",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "988fe77e3336e03e4396ce31d48abb4cc1ee40aaae882c32b2d6121df885bb8b",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2022&dataFinal=01/12/2026",
+      "sha256": "448aa3cf5ea0d15a18d8f143ab300f71d01833398fbf1e4f94aa8ee6daf9c5ba",
+      "bytes": 2205
+    }
+  ]
+}

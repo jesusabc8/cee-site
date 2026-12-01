@@ -1,0 +1,14 @@
+{
+  "serie": "tips5",
+  "fonte": "fred",
+  "codigo": "FRED DFII5",
+  "extraido_em": "2026-12-01T02:51:46.427Z",
+  "arquivos": [
+    {
+      "arquivo": "DFII5.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII5&cosd=2012-01-01",
+      "sha256": "ba189d29c88fd5a7298ed98665af8764b5713eb7c4f14ecd4215d6813ac0d6d3",
+      "bytes": 63101
+    }
+  ]
+}

@@ -27,8 +27,8 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=432",
-    "extraido_em": "2026-11-23T13:53:12.600Z",
-    "vintage_dir": "data/raw/bcb-sgs/selic_meta/2026-11-23",
+    "extraido_em": "2026-12-01T02:51:46.427Z",
+    "vintage_dir": "data/raw/bcb-sgs/selic_meta/2026-12-01",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -88,12 +88,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "98b3e6aaeb88b5ba288e733bb643cb4b6fc39c5c2fdb1ee9abd59442df062f66"
+        "sha256": "12040447993d4133d64147b6e69a99a228ad08f36c8982cfd89cda08544e731a"
       }
     ],
-    "linhas": 179,
+    "linhas": 180,
     "primeiro": "2012-01",
-    "ultimo": "2026-11",
+    "ultimo": "2026-12",
     "desatualizado": false,
     "falha": null
   },
@@ -104,17 +104,17 @@
     "unidade": "%",
     "frequencia": "trimestre móvel (mensal)",
     "url_publica": "https://sidra.ibge.gov.br/tabela/6381",
-    "extraido_em": "2026-11-17T18:53:51.571Z",
-    "vintage_dir": "data/raw/ibge-sidra/desocupacao/2026-11-17",
+    "extraido_em": "2026-12-01T02:51:46.427Z",
+    "vintage_dir": "data/raw/ibge-sidra/desocupacao/2026-12-01",
     "arquivos": [
       {
         "arquivo": "resposta.json",
-        "sha256": "22fef4bf7154f51c6e9b0bfae044226a7545a34ae5e60b7c247a0b94e71b465c"
+        "sha256": "ef12593da88b411085600cae678d5128ee95290f7b22e8b4148a2e3ec1d28027"
       }
     ],
-    "linhas": 175,
+    "linhas": 176,
     "primeiro": "2012-03",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "desatualizado": false,
     "falha": null
   },
@@ -125,17 +125,17 @@
     "unidade": "% (variação no ano de referência)",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-11-23T13:53:12.600Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_ipca/2026-11-23",
+    "extraido_em": "2026-12-01T02:51:46.427Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_ipca/2026-12-01",
     "arquivos": [
       {
         "arquivo": "resposta.json",
-        "sha256": "7c306099c6fb7a309e30bddfc29f68350d1d02a6566e8762a58253c0e1698894"
+        "sha256": "ee086005c4a9ac02314692180310cd8860c9df782b9511c7f1790059a1470e4b"
       }
     ],
-    "linhas": 3630,
+    "linhas": 3655,
     "primeiro": "2024-01-02",
-    "ultimo": "2026-11-19",
+    "ultimo": "2026-11-27",
     "desatualizado": false,
     "falha": null
   }

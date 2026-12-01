@@ -1,0 +1,26 @@
+{
+  "serie": "bma_compulsorio",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 1828",
+  "extraido_em": "2026-12-01T02:51:46.427Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1828/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "417b49862d368f9f85b7a60365067ec1ccf88bc9f9884ea56529a68913f20c06",
+      "bytes": 2521
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1828/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "8f0e95c62c03a50619bdd69678d3131eb45827ab25b879020653edc2b4be7f9f",
+      "bytes": 2521
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1828/dados?formato=json&dataInicial=01/01/2022&dataFinal=01/12/2026",
+      "sha256": "dee72413557c3de9579c4fef84815c2e30c406495b34c9fe941354449bfb8ec0",
+      "bytes": 2437
+    }
+  ]
+}

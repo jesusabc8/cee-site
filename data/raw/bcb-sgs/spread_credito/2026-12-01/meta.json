@@ -1,0 +1,26 @@
+{
+  "serie": "spread_credito",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 20783",
+  "extraido_em": "2026-12-01T02:51:46.427Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20783/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "570ffbfd1b598b4ea34dca31afa4f653e9b057e465b307c94c021cc57dcc8f42",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20783/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "18146bdcd0933f5ad642510b0380df72672dc475785f668135e79aac99d427e2",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20783/dados?formato=json&dataInicial=01/01/2022&dataFinal=01/12/2026",
+      "sha256": "e4cc46d85ba699b17cc721bbad7bda7119814fd323c920d091ffff3414bc5e5b",
+      "bytes": 2205
+    }
+  ]
+}

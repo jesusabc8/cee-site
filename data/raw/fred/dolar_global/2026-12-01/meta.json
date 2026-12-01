@@ -1,0 +1,14 @@
+{
+  "serie": "dolar_global",
+  "fonte": "fred",
+  "codigo": "FRED DTWEXBGS",
+  "extraido_em": "2026-12-01T02:51:46.427Z",
+  "arquivos": [
+    {
+      "arquivo": "DTWEXBGS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2012-01-01",
+      "sha256": "bba2a2372e6e9baba31a70e346a244fc9fa834ac745540f25fe6e7937f61d1e4",
+      "bytes": 75667
+    }
+  ]
+}

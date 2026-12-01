@@ -6,7 +6,7 @@
       "WARNING: At least one visually significant trading day peak has been"
     ],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/base_restrita.yaml",
     "sha256_especificacao": "46feb6d0d4ee864a7046f7716765c44fbfca7b4857ffd2aab8ad548cee9e03d1"
@@ -14,9 +14,11 @@
   "depositos_vista": {
     "modelo": "(1 1 1)(0 1 1)",
     "transformacao": "log",
-    "avisos": [],
+    "avisos": [
+      "WARNING: At least one visually significant trading day peak has been"
+    ],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/depositos_vista.yaml",
     "sha256_especificacao": "1e812da4bb59850d4c2df4b2817532c6e7ff8aa7638940b12d429479184da04d"
@@ -144,7 +146,7 @@
     "transformacao": "log",
     "avisos": [],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/m1.yaml",
     "sha256_especificacao": "0a291fdefe0f6161f598727dc6dc9fd7f0a747c1712473d989186a9d23f20b58"
@@ -154,7 +156,7 @@
     "transformacao": "log",
     "avisos": [],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/m2.yaml",
     "sha256_especificacao": "0a0129affadc7a9c386887418c0b9f24c291a151f737aed80e03be45c8411bbe"
@@ -167,7 +169,7 @@
       "WARNING: At least one visually significant trading day peak has been"
     ],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/m3.yaml",
     "sha256_especificacao": "da8d708e2caaa944dadacffd30650d44485ef4328efc7fcd5b54e72b681fc1bb"
@@ -177,7 +179,7 @@
     "transformacao": "log",
     "avisos": [],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/m4.yaml",
     "sha256_especificacao": "6e3dac8571c4252f778a164ea3a07c760e5615bf36158d72bfd276994bc45cc2"
@@ -301,7 +303,7 @@
       "WARNING: At least one visually significant trading day peak has been"
     ],
     "primeiro": "2012-01",
-    "ultimo": "2026-09",
+    "ultimo": "2026-10",
     "programa": "X-13ARIMA-SEATS 1.1 build 62",
     "especificacao": "data/specs/x13/pmpp.yaml",
     "sha256_especificacao": "5ac38087b8ae894058f0d8aeb63b9dcb1d02ed1e21cfce7f8179e9f496496a38"
