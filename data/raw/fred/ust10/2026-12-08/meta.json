@@ -1,0 +1,14 @@
+{
+  "serie": "ust10",
+  "fonte": "fred",
+  "codigo": "FRED DGS10",
+  "extraido_em": "2026-12-08T02:26:53.332Z",
+  "arquivos": [
+    {
+      "arquivo": "DGS10.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2012-01-01",
+      "sha256": "38914f5166ac7bb289140f13d3eced11ec7232528af060c84eab909c3e7c01f1",
+      "bytes": 61679
+    }
+  ]
+}

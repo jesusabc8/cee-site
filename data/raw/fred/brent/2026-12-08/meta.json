@@ -1,0 +1,14 @@
+{
+  "serie": "brent",
+  "fonte": "fred",
+  "codigo": "FRED DCOILBRENTEU",
+  "extraido_em": "2026-12-08T02:26:53.332Z",
+  "arquivos": [
+    {
+      "arquivo": "DCOILBRENTEU.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2012-01-01",
+      "sha256": "08dea4d4b37e6ff0477173429473256a0395f29d285f2edf3deaaf7ae705dea8",
+      "bytes": 66467
+    }
+  ]
+}

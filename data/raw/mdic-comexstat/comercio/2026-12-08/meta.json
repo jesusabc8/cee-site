@@ -1,0 +1,48 @@
+{
+  "serie": "comercio",
+  "fonte": "mdic-comexstat",
+  "codigo": "ComexStat API /general: flow export e import, monthDetail, metricFOB",
+  "extraido_em": "2026-12-08T02:26:53.332Z",
+  "arquivos": [
+    {
+      "arquivo": "export.json",
+      "url": "https://api-comexstat.mdic.gov.br/general",
+      "metodo": "POST",
+      "corpo": {
+        "flow": "export",
+        "monthDetail": true,
+        "period": {
+          "from": "2014-01",
+          "to": "2026-12"
+        },
+        "filters": [],
+        "details": [],
+        "metrics": [
+          "metricFOB"
+        ]
+      },
+      "sha256": "bf4d329c514e4c6727a3619ae96caf4ebc43a84ddfdf3446da57a38178faaad1",
+      "bytes": 9541
+    },
+    {
+      "arquivo": "import.json",
+      "url": "https://api-comexstat.mdic.gov.br/general",
+      "metodo": "POST",
+      "corpo": {
+        "flow": "import",
+        "monthDetail": true,
+        "period": {
+          "from": "2014-01",
+          "to": "2026-12"
+        },
+        "filters": [],
+        "details": [],
+        "metrics": [
+          "metricFOB"
+        ]
+      },
+      "sha256": "206d7f5a5d0a2bd67cf1b56f2f1fde23ffda2572f1caada7252da260f6f4b0a6",
+      "bytes": 9541
+    }
+  ]
+}

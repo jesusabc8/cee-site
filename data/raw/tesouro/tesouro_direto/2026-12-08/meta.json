@@ -1,0 +1,14 @@
+{
+  "serie": "tesouro_direto",
+  "fonte": "tesouro",
+  "codigo": "Tesouro Transparente (CKAN), conjunto \"Taxas dos Títulos Ofertados pelo Tesouro Direto\", arquivo precotaxatesourodireto.csv",
+  "extraido_em": "2026-12-08T02:26:53.332Z",
+  "arquivos": [
+    {
+      "arquivo": "precotaxatesourodireto.csv",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv",
+      "sha256": "8dad0866f2c35433c50a4e9706bdf8a60259287f1a049f6c894817c9e6b28d3f",
+      "bytes": 14755571
+    }
+  ]
+}

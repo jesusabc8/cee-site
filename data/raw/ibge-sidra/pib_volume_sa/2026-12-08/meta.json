@@ -1,0 +1,14 @@
+{
+  "serie": "pib_volume_sa",
+  "fonte": "ibge-sidra",
+  "codigo": "SIDRA 1621, variável 584, classificação 11255 [90707] (Brasil)",
+  "extraido_em": "2026-12-08T02:26:53.332Z",
+  "arquivos": [
+    {
+      "arquivo": "resposta.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1621/periodos/all/variaveis/584?localidades=N1%5Ball%5D&classificacao=11255%5B90707%5D",
+      "sha256": "2889e2c96e649b798582f07ba562c29c18d569679d73445657808a8880dfa746",
+      "bytes": 2591
+    }
+  ]
+}
