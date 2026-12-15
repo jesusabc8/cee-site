@@ -1,0 +1,26 @@
+{
+  "serie": "nucleo_p55",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 28750",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.28750/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "02369305ba774740babe468c382a03b8e3ff6e87b018d3d8f404a4884ed78a29",
+      "bytes": 2221
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.28750/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "9f1e6f5ecb9f1237492ed8261df6c88566bfb9577bba9e6673ce0d5bacfb7943",
+      "bytes": 2221
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.28750/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "6917181e0c7ebc7bc6c456da7ce4c58c06a5a308855f6f8a6af3713942d0f8a3",
+      "bytes": 2184
+    }
+  ]
+}

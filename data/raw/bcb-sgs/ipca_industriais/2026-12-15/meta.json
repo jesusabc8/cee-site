@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_industriais",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 27863",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27863/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "c6cab9961631ed8478966b197fbf25ec2232f7b371c68556604df8f1df060938",
+      "bytes": 2228
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27863/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "ee5fcc15847c84ae96b69bf155d2d8207cf8cac611b66de4a6128937e062b61a",
+      "bytes": 2232
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27863/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "e5280515aea5aa316fb0bb6791c80f8c322b4c9cfa0c1f6a7e8834654607a048",
+      "bytes": 2193
+    }
+  ]
+}

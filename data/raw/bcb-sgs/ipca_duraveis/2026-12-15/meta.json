@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_duraveis",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 10843",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10843/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "43e082ef73ab77df0eaeb86a9d6f95f4953ceb9af1623f31465e4adaac9412a7",
+      "bytes": 2239
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10843/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "2044b031b14440e1bd9ca236e8269c43c489de6080745329632a960f03e0975b",
+      "bytes": 2237
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10843/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "146af4e885ac4f928e2568bae181d0801b76e781f12ea99e1b4f3360f1591629",
+      "bytes": 2206
+    }
+  ]
+}

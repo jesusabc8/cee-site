@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_alim_dom",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 27864",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27864/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "9a52b36b2ae9d5de9018175093fabee2d74d949af08f7b02b06b7f37f7568ab3",
+      "bytes": 2235
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27864/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "aa4708eb17885e9003f1a59e301d66a67edbccc7da80db18edd1667ee04d4b29",
+      "bytes": 2240
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27864/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "edbd9bb3d02034726165aea509ac937bad1e81c234157740bd5e5e1f34fc8d6c",
+      "bytes": 2201
+    }
+  ]
+}

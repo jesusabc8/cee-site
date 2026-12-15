@@ -1,0 +1,14 @@
+{
+  "serie": "ipca",
+  "fonte": "ibge-sidra",
+  "codigo": "SIDRA 1737, variáveis 63 e 2265 (Brasil)",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "resposta.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1737/periodos/201201-209912/variaveis/63%7C2265?localidades=N1%5Ball%5D",
+      "sha256": "b5d7fbdba1cc019f9b164fdbe3368f434db002c494380f0a526aa1e79c84fc45",
+      "bytes": 6174
+    }
+  ]
+}

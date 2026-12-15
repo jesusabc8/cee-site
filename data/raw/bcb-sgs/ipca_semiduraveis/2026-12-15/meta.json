@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_semiduraveis",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 10842",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10842/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "dbea8105b388ce1ac58f89c62aaf398b6de80144e599db7fab3235f2d3c79626",
+      "bytes": 2234
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10842/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "a881f0ab074a6e60908fe276d77ed5def41a530ad25386352c7a8f16a065e785",
+      "bytes": 2240
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10842/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "36f436c88b496e2405da9bc6157f05beba8b9bbf83d7ee9cdda285862db5788e",
+      "bytes": 2195
+    }
+  ]
+}

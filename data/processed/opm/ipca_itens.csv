@@ -37473,3 +37473,460 @@ periodo,codigo,nivel,nome,variacao_mensal,peso
 2026-10,107702,4,Alimento infantil,1.3,0.0026
 2026-10,109463,4,Atomatado,0.9,0.1219
 2026-10,109464,3,Produtos óticos,0.19,0.2402
+2026-11,7169,0,Índice geral,0.36,100
+2026-11,7170,1,Alimentação e bebidas,1.7,21.7017
+2026-11,7171,2,Alimentação no domicílio,2.01,15.5805
+2026-11,7172,3,"Cereais, leguminosas e oleaginosas",2,0.7718
+2026-11,7173,4,Arroz,2.29,0.5535
+2026-11,7175,4,Feijão - mulatinho,2.09,0.013
+2026-11,7176,4,Feijão - preto,4.62,0.0447
+2026-11,7184,3,"Farinhas, féculas e massas",0.7,0.4687
+2026-11,7185,4,Farinha de arroz,1.02,0.0029
+2026-11,7187,4,Macarrão,0.79,0.1371
+2026-11,7188,4,Fubá de milho,-0.22,0.0073
+2026-11,7190,4,Flocos de milho,1.43,0.0091
+2026-11,7191,4,Farinha de trigo,1.06,0.0466
+2026-11,7195,4,Farinha de mandioca,1.33,0.11
+2026-11,7200,3,"Tubérculos, raízes e legumes",21.15,0.9358
+2026-11,7201,4,Batata-doce,0.21,0.0368
+2026-11,7202,4,Batata-inglesa,3.26,0.22
+2026-11,7203,4,Inhame,10.59,0.0022
+2026-11,7204,4,Mandioca (aipim),5.29,0.0201
+2026-11,7206,4,Abobrinha,-6.24,0.0101
+2026-11,7209,4,Pepino,-10.74,0.0039
+2026-11,7210,4,Pimentão,10.5,0.0237
+2026-11,7212,4,Tomate,43.36,0.3582
+2026-11,7215,4,Cebola,18.4,0.1983
+2026-11,7216,4,Cenoura,-6.18,0.0624
+2026-11,7219,3,Açúcares e derivados,0.7,0.7729
+2026-11,7220,4,Açúcar refinado,0.9,0.0949
+2026-11,7221,4,Açúcar cristal,2.49,0.1006
+2026-11,7230,4,Sorvete,-0.43,0.1622
+2026-11,7233,4,Doce de frutas em pasta,0.96,0.0011
+2026-11,7241,3,Hortaliças e verduras,-1.11,0.2614
+2026-11,7242,4,Alface,-2.31,0.1277
+2026-11,7244,4,Coentro,3,0.0088
+2026-11,7245,4,Couve,-3.21,0.0182
+2026-11,7246,4,Couve-flor,1,0.0035
+2026-11,7248,4,Repolho,2.07,0.0174
+2026-11,7249,4,Cheiro-verde,-1.79,0.0541
+2026-11,7253,4,Brócolis,3,0.0318
+2026-11,7254,3,Frutas,-0.01,1.1228
+2026-11,7255,4,Banana-da-terra,-3.61,0.018
+2026-11,7256,4,Abacaxi,-1.14,0.0203
+2026-11,7257,4,Abacate,0.46,0.0008
+2026-11,7258,4,Banana - d'água,-0.14,0.1051
+2026-11,7259,4,Banana - maçã,3.24,0.0056
+2026-11,7260,4,Banana - prata,1.16,0.1905
+2026-11,7262,4,Laranja - baía,4.61,0.0038
+2026-11,7263,4,Laranja - lima,9.73,0.0053
+2026-11,7265,4,Limão,4.38,0.0445
+2026-11,7266,4,Maçã,0.13,0.1596
+2026-11,7267,4,Mamão,0.28,0.1222
+2026-11,7268,4,Manga,-5.71,0.0685
+2026-11,7269,4,Maracujá,4.8,0.0105
+2026-11,7270,4,Melancia,1.07,0.0367
+2026-11,7271,4,Melão,-2.35,0.0248
+2026-11,7272,4,Pera,-0.42,0.0267
+2026-11,7275,4,Tangerina,-0.47,0.0872
+2026-11,7276,4,Uva,0.83,0.0784
+2026-11,7279,4,Laranja - pera,1.15,0.0949
+2026-11,7280,4,Morango,-17.12,0.0141
+2026-11,7281,4,Goiaba,1.34,0.0052
+2026-11,7283,3,Carnes,3.54,2.9095
+2026-11,7285,4,Fígado,0.07,0.0173
+2026-11,7287,4,Carne de porco,0.59,0.3044
+2026-11,7288,4,Carne de carneiro,3.63,0.0024
+2026-11,7290,4,Cupim,0.5,0.0106
+2026-11,7291,4,Contrafilé,3.61,0.5075
+2026-11,7292,4,Filé-mignon,5.13,0.0285
+2026-11,7293,4,Chã de dentro,4.13,0.3343
+2026-11,7294,4,Alcatra,3.66,0.3785
+2026-11,7295,4,Patinho,3.75,0.1899
+2026-11,7296,4,Lagarto redondo,6.67,0.0088
+2026-11,7298,4,Músculo,4.23,0.1659
+2026-11,7299,4,Pá,3.22,0.1224
+2026-11,7300,4,Acém,4.49,0.2894
+2026-11,7301,4,Peito,6.99,0.0165
+2026-11,7302,4,Costela,3.93,0.3756
+2026-11,7303,3,Pescados,0.43,0.1783
+2026-11,7305,4,Peixe - anchova,-4.16,0.0005
+2026-11,7306,4,Peixe - corvina,1.59,0.0181
+2026-11,7309,4,Peixe - tainha,-1.51,0.0017
+2026-11,7310,4,Peixe - sardinha,1.91,0.0044
+2026-11,7311,4,Camarão,-1.21,0.0219
+2026-11,7313,4,Peixe - cavala,-0.81,0.0007
+2026-11,7317,4,Peixe - serra,-0.34,0.0009
+2026-11,7320,4,Peixe - pescada,1.04,0.0223
+2026-11,7323,4,Caranguejo,1.3,0.0042
+2026-11,7333,4,Peixe - dourada,4.74,0.0047
+2026-11,7335,3,Carnes e peixes industrializados,-0.15,0.5852
+2026-11,7336,4,Presunto,0.36,0.0882
+2026-11,7339,4,Linguiça,-0.97,0.2819
+2026-11,7341,4,Mortadela,-0.24,0.0428
+2026-11,7343,4,Bacalhau,0.33,0.0112
+2026-11,7347,4,Carne de porco salgada e defumada,-0.97,0.0067
+2026-11,7349,3,Aves e ovos,-0.18,1.1756
+2026-11,7355,4,Ovo de galinha,-0.49,0.232
+2026-11,7356,3,Leites e derivados,-1.2,1.902
+2026-11,7358,4,Leite condensado,0.47,0.0216
+2026-11,7359,4,Leite em pó,-0.16,0.2108
+2026-11,7367,4,Manteiga,-0.54,0.0585
+2026-11,7368,4,Leite fermentado,0.39,0.0128
+2026-11,7372,3,Panificados,0.76,1.7008
+2026-11,7373,4,Biscoito,0.31,0.4649
+2026-11,7375,4,Pão francês,1.05,0.8577
+2026-11,7376,4,Pão doce,1.22,0.0914
+2026-11,7377,4,Pão de forma,0.87,0.1093
+2026-11,7378,4,Bolo,0.58,0.1462
+2026-11,7380,4,Pão de queijo,-1.56,0.0313
+2026-11,7384,3,Óleos e gorduras,0.76,0.4126
+2026-11,7385,4,Óleo de soja,1.38,0.2435
+2026-11,7386,4,Azeite de oliva,0.01,0.066
+2026-11,7389,3,Bebidas e infusões,-0.13,1.8363
+2026-11,7390,4,Suco de frutas,0.64,0.1317
+2026-11,7392,4,Café moído,-1.82,0.5138
+2026-11,7393,4,Café solúvel,-0.88,0.0101
+2026-11,7396,4,Cerveja,0.65,0.4059
+2026-11,7397,4,Outras bebidas alcoólicas,-0.02,0.0371
+2026-11,7399,4,Vinho,0.76,0.0582
+2026-11,7401,3,Enlatados e conservas,0.8,0.1619
+2026-11,7406,4,Palmito em conserva,-2.09,0.0184
+2026-11,7407,4,Pepino em conserva,0.77,0.0044
+2026-11,7411,4,Sopa desidratada,0.28,0.0019
+2026-11,7412,4,Azeitona,0.46,0.0338
+2026-11,7415,3,Sal e condimentos,0.16,0.3849
+2026-11,7416,4,Leite de coco,-2.16,0.0023
+2026-11,7418,4,Alho,-0.28,0.1057
+2026-11,7420,4,Colorau,-4.21,0.0007
+2026-11,7421,4,Caldo de tucupi,1.52,0.0008
+2026-11,7422,4,Fermento,0.3,0.0062
+2026-11,7423,4,Maionese,-1.05,0.0529
+2026-11,7424,4,Vinagre,1.75,0.0167
+2026-11,7425,4,Caldo concentrado,1.03,0.0111
+2026-11,7428,4,Tempero misto,0.41,0.0612
+2026-11,7432,2,Alimentação fora do domicílio,0.91,6.1212
+2026-11,7433,3,Alimentação fora do domicílio,0.91,6.1212
+2026-11,7434,4,Refeição,0.83,3.6309
+2026-11,7435,4,Lanche,1.15,1.9532
+2026-11,7438,4,Cafezinho,0.31,0.0514
+2026-11,7440,4,Cerveja,0.51,0.2795
+2026-11,7443,4,Outras bebidas alcoólicas,1.03,0.0071
+2026-11,7444,4,Doces,0.87,0.0048
+2026-11,7445,1,Habitação,0.31,15.3857
+2026-11,7446,2,Encargos e manutenção,0.18,9.8111
+2026-11,7447,3,Aluguel e taxas,0.21,7.7326
+2026-11,7448,4,Aluguel residencial,0.32,3.6455
+2026-11,7449,4,Condomínio,0.25,2.2369
+2026-11,7451,4,Taxa de água e esgoto,-0.05,1.8484
+2026-11,7453,4,Mudança,-0.78,0.0019
+2026-11,7454,3,Reparos,0.21,1.3434
+2026-11,7455,4,Ferragens,-0.1,0.009
+2026-11,7456,4,Material de eletricidade,0.42,0.0118
+2026-11,7459,4,Tinta,-0.22,0.2922
+2026-11,7461,3,Artigos de limpeza,-0.27,0.735
+2026-11,7463,4,Saco para lixo,-1.01,0.0041
+2026-11,7464,4,Água sanitária,0.4,0.0605
+2026-11,7465,4,Detergente,-0.53,0.1567
+2026-11,7466,4,Sabão em pó,-0.64,0.2179
+2026-11,7467,4,Desinfetante,1.09,0.0604
+2026-11,7470,4,Sabão em barra,-0.56,0.0258
+2026-11,7471,4,Esponja de limpeza,-0.63,0.0042
+2026-11,7477,4,Papel toalha,1.62,0.0042
+2026-11,7479,2,Combustíveis e energia,0.54,5.5746
+2026-11,7480,3,Combustíveis (domésticos),0.7,1.399
+2026-11,7481,4,Carvão vegetal,0.69,0.0061
+2026-11,7482,4,Gás de botijão,0.71,1.2452
+2026-11,7483,4,Gás encanado,0.65,0.1478
+2026-11,7484,3,Energia elétrica residencial,0.49,4.1756
+2026-11,7485,4,Energia elétrica residencial,0.49,4.1756
+2026-11,7486,1,Artigos de residência,-0.61,3.4754
+2026-11,7487,2,Móveis e utensílios,-0.22,1.7243
+2026-11,7488,3,Mobiliário,-0.31,1.1891
+2026-11,7489,4,Móvel para sala,0.03,0.3732
+2026-11,7490,4,Móvel para quarto,-0.4,0.5418
+2026-11,7492,4,Móvel para copa e cozinha,-0.69,0.2381
+2026-11,7493,4,Colchão,-0.1,0.0142
+2026-11,7495,3,Utensílios e enfeites,-0.17,0.3692
+2026-11,7497,4,Tapete,0.89,0.0394
+2026-11,7498,4,Cortina,0.63,0.0715
+2026-11,7508,4,Flores naturais,2.95,0.0064
+2026-11,7517,3,"Cama, mesa e banho",0.32,0.166
+2026-11,7518,4,Roupa de cama,0.36,0.1611
+2026-11,7520,4,Roupa de banho,-1.11,0.0049
+2026-11,7521,2,Aparelhos eletroeletrônicos,-1.36,1.4032
+2026-11,7522,3,Eletrodomésticos e equipamentos,-1.61,0.7767
+2026-11,7523,4,Refrigerador,-1.57,0.2987
+2026-11,7526,4,Máquina de lavar roupa,-2.25,0.2072
+2026-11,7530,4,Ventilador,-0.59,0.016
+2026-11,7531,4,Fogão,-0.78,0.1509
+2026-11,7539,4,Chuveiro elétrico,1.61,0.0083
+2026-11,7541,3,"Tv, som e informática",-1.04,0.6265
+2026-11,7542,4,Televisor,-1.63,0.3626
+2026-11,7543,4,Aparelho de som,-1.62,0.0088
+2026-11,7548,2,Consertos e manutenção,0.5,0.3478
+2026-11,7549,3,Consertos e manutenção,0.5,0.3478
+2026-11,7555,4,Reforma de estofado,0.6,0.0488
+2026-11,7558,1,Vestuário,-0.09,4.6231
+2026-11,7559,2,Roupas,0.08,3.0626
+2026-11,7560,3,Roupa masculina,-0.55,1.1664
+2026-11,7561,4,Calça comprida masculina,-0.57,0.3039
+2026-11,7563,4,Agasalho masculino,-1.13,0.0215
+2026-11,7565,4,Cueca,-0.26,0.0067
+2026-11,7572,3,Roupa feminina,0.22,1.3181
+2026-11,7573,4,Calça comprida feminina,0.22,0.3179
+2026-11,7574,4,Agasalho feminino,-0.95,0.0245
+2026-11,7575,4,Saia,1.15,0.0087
+2026-11,7576,4,Vestido,0.51,0.2812
+2026-11,7577,4,Blusa,0.15,0.5103
+2026-11,7579,4,Lingerie,0.2,0.1052
+2026-11,7587,3,Roupa infantil,1.01,0.578
+2026-11,7589,4,Calça comprida infantil,0.2,0.0732
+2026-11,7590,4,Agasalho infantil,-1.67,0.0077
+2026-11,7591,4,Vestido infantil,1.76,0.0526
+2026-11,7604,2,Calçados e acessórios,-0.37,1.2311
+2026-11,7605,3,Calçados e acessórios,-0.37,1.2311
+2026-11,7606,4,Sapato masculino,-1.02,0.1683
+2026-11,7607,4,Sapato feminino,0.02,0.2873
+2026-11,7608,4,Sapato infantil,-1.56,0.0297
+2026-11,7614,4,Tênis,-0.44,0.4801
+2026-11,7615,2,Joias e bijuterias,-0.76,0.2789
+2026-11,7616,3,Joias e bijuterias,-0.76,0.2789
+2026-11,7617,4,Bijuteria,1.64,0.019
+2026-11,7618,4,Joia,-0.97,0.2127
+2026-11,7619,4,Relógio de pulso,-0.8,0.0471
+2026-11,7620,2,Tecidos e armarinho,0.74,0.0505
+2026-11,7621,3,Tecidos e armarinho,0.74,0.0505
+2026-11,7622,4,Tecido,0.34,0.0409
+2026-11,7623,4,Artigos de armarinho,2.42,0.0096
+2026-11,7625,1,Transportes,-0.37,20.0293
+2026-11,7626,2,Transportes,-0.37,20.0293
+2026-11,7627,3,Transporte público,-1.39,3.1128
+2026-11,7628,4,Ônibus urbano,0,1.1049
+2026-11,7629,4,Táxi,0,0.2029
+2026-11,7630,4,Trem,0,0.0368
+2026-11,7631,4,Ônibus intermunicipal,0.03,0.4153
+2026-11,7632,4,Ônibus interestadual,2.53,0.1158
+2026-11,7634,4,Passagem aérea,-9.57,0.7008
+2026-11,7635,4,Metrô,0,0.0644
+2026-11,7639,4,Transporte escolar,0,0.1256
+2026-11,7640,3,Veículo próprio,-0.19,10.8591
+2026-11,7641,4,Automóvel novo,-0.46,2.899
+2026-11,7642,4,Emplacamento e licença,0.01,2.5578
+2026-11,7643,4,Seguro voluntário de veículo,-0.37,0.7044
+2026-11,7644,4,Óleo lubrificante,1.97,0.1446
+2026-11,7645,4,Acessórios e peças,0.65,0.1718
+2026-11,7647,4,Conserto de automóvel,0.37,1.874
+2026-11,7648,4,Estacionamento,1.12,0.0639
+2026-11,7649,4,Pedágio,0,0.0888
+2026-11,7653,4,Pintura de veículo,0.33,0.0169
+2026-11,7654,4,Motocicleta,-0.05,0.5993
+2026-11,7656,3,Combustíveis (veículos),-0.15,6.0574
+2026-11,7657,4,Gasolina,-0.65,5.1133
+2026-11,7658,4,Etanol,3.34,0.617
+2026-11,7659,4,Óleo diesel,0.21,0.2623
+2026-11,7660,1,Saúde e cuidados pessoais,-0.31,13.7292
+2026-11,7661,2,Produtos farmacêuticos e óticos,-0.12,3.6947
+2026-11,7662,3,Produtos farmacêuticos,-0.16,3.4545
+2026-11,7663,4,Anti-infeccioso e antibiótico,-0.25,0.241
+2026-11,7664,4,Analgésico e antitérmico,-0.33,0.6079
+2026-11,7665,4,Anti-inflamatório e antirreumático,0.52,0.1599
+2026-11,7666,4,Antigripal e antitussígeno,-0.36,0.2222
+2026-11,7669,4,Antialérgico e broncodilatador,-0.05,0.1696
+2026-11,7670,4,Gastroprotetor,0.2,0.1494
+2026-11,7671,4,Vitamina e fortificante,0.43,0.2329
+2026-11,7673,4,Psicotrópico e anorexígeno,0.39,0.3136
+2026-11,7674,4,Hipotensor e hipocolesterolêmico,-1.01,0.5866
+2026-11,7677,4,Antidiabético,0.29,0.1733
+2026-11,7683,2,Serviços de saúde,0.33,5.9879
+2026-11,7684,3,Serviços médicos e dentários,0.02,1.2234
+2026-11,7685,4,Médico,0.08,0.5663
+2026-11,7686,4,Dentista,-0.07,0.5899
+2026-11,7690,3,Serviços laboratoriais e hospitalares,0.31,0.6009
+2026-11,7691,4,Exame de laboratório,0.29,0.1078
+2026-11,7692,4,Hospitalização e cirurgia,0.34,0.3664
+2026-11,7695,3,Plano de saúde,0.42,4.1637
+2026-11,7696,4,Plano de saúde,0.42,4.1637
+2026-11,7697,2,Cuidados pessoais,-1.41,4.0466
+2026-11,7698,3,Higiene pessoal,-1.41,4.0466
+2026-11,7699,4,Produto para cabelo,-0.15,0.6594
+2026-11,7703,4,Produto para unha,1.57,0.0036
+2026-11,7704,4,Perfume,-2.47,1.1153
+2026-11,7707,4,Desodorante,-0.11,0.4034
+2026-11,7708,4,Absorvente higiênico,0.84,0.1084
+2026-11,7709,4,Sabonete,-0.24,0.3419
+2026-11,7710,4,Papel higiênico,-1,0.2014
+2026-11,7711,4,Artigos de maquiagem,-6.33,0.1624
+2026-11,7712,1,Despesas pessoais,0.63,10.3714
+2026-11,7713,2,Serviços pessoais,0.53,6.3778
+2026-11,7714,3,Serviços pessoais,0.53,6.3778
+2026-11,7715,4,Costureira,1.11,0.0136
+2026-11,7720,4,Empregado doméstico,0.62,2.7768
+2026-11,7721,4,Depilação,0.07,0.0636
+2026-11,7723,4,Cartório,0,0.0232
+2026-11,7724,4,Despachante,0.88,0.0828
+2026-11,7727,4,Serviço bancário,0,1.6822
+2026-11,7728,4,Conselho de classe,0.43,0.0482
+2026-11,7730,3,Recreação,0.95,3.3026
+2026-11,7733,4,Clube,0.56,0.0796
+2026-11,7735,4,Instrumento musical,-0.43,0.0157
+2026-11,7736,4,Bicicleta,-0.43,0.0845
+2026-11,7738,4,Brinquedo,-1.02,0.1957
+2026-11,7746,4,Material de caça e pesca,-2.4,0.0078
+2026-11,7758,3,Fumo,0.01,0.6909
+2026-11,7759,4,Cigarro,0.01,0.6909
+2026-11,7766,1,Educação,0,6.1557
+2026-11,7767,2,"Cursos, leitura e papelaria",0,6.1557
+2026-11,7769,4,Creche,0,0.2047
+2026-11,7777,3,Leitura,-0.23,0.5418
+2026-11,7778,4,Jornal diário,1.75,0.0391
+2026-11,7782,3,Papelaria,0.35,0.14
+2026-11,7783,4,Caderno,0.07,0.0501
+2026-11,7785,4,Artigos de papelaria,0.51,0.0899
+2026-11,7786,1,Comunicação,0.53,4.5285
+2026-11,7787,2,Comunicação,0.53,4.5285
+2026-11,7788,3,Comunicação,0.53,4.5285
+2026-11,7789,4,Correio,0,0.0666
+2026-11,7794,4,Aparelho telefônico,-0.39,0.6915
+2026-11,8874,4,Peixe - peroá,-2.28,0.0007
+2026-11,12222,4,Feijão - carioca (rajado),-0.29,0.132
+2026-11,12224,4,Balas,0.55,0.017
+2026-11,12294,4,Lagarto comum,4.25,0.0796
+2026-11,12300,4,Peixe - castanha,2.95,0.0008
+2026-11,12301,4,Peixe - palombeta,-4.69,0.0006
+2026-11,12302,4,Peixe - tilápia,-0.19,0.0413
+2026-11,12304,4,Salsicha,-0.53,0.0385
+2026-11,12305,4,Salame,-1.6,0.0078
+2026-11,12379,4,Carne-seca e de sol,1.84,0.1081
+2026-11,12393,4,Leite longa vida,-2.81,0.7896
+2026-11,12394,4,Iogurte e bebidas lácteas,-0.97,0.1894
+2026-11,12395,4,Margarina,-0.2,0.103
+2026-11,12396,4,Açaí (emulsão),1.05,0.0559
+2026-11,12397,4,Sal,2.09,0.0044
+2026-11,12398,4,Revestimento de piso e parede,-0.53,0.2325
+2026-11,12399,4,Telha,0.44,0.0397
+2026-11,12401,4,Móvel infantil,0.02,0.0218
+2026-11,12402,4,Utensílios de metal,-0.97,0.1411
+2026-11,12403,4,Utensílios de vidro e louça,-0.09,0.0417
+2026-11,12405,4,Conserto de refrigerador,0.71,0.0162
+2026-11,12406,4,Conserto de máquina de lavar roupa,0.55,0.0046
+2026-11,12408,4,Uniforme escolar,0,0.0871
+2026-11,12409,4,Conjunto infantil,0.83,0.1306
+2026-11,12411,4,Pneu,-0.34,0.1992
+2026-11,12412,4,Dermatológico,0.69,0.1485
+2026-11,12414,4,Aparelho ortodôntico,0.33,0.0194
+2026-11,12416,4,Exame de imagem,0.23,0.1267
+2026-11,12420,4,Fralda descartável,-0.57,0.2233
+2026-11,12421,4,Manicure,0.48,0.4522
+2026-11,12427,3,Cursos regulares,0,4.6692
+2026-11,12428,4,Atividades físicas,0.31,0.392
+2026-11,12431,4,Peixe - salmão,-0.67,0.0138
+2026-11,12433,4,Vidro,2.05,0.0025
+2026-11,12434,4,Ar-condicionado,-2.1,0.0956
+2026-11,12435,4,Fisioterapeuta,0.47,0.0004
+2026-11,12436,4,Psicólogo,0.19,0.0473
+2026-11,31694,4,Peixe - pintado,2.77,0.0004
+2026-11,41129,4,Peixe - tambaqui,0.82,0.0185
+2026-11,47617,4,Feijão - macáçar (fradinho),3.46,0.016
+2026-11,47618,4,Milho (em grão),1.97,0.0125
+2026-11,47619,4,Macarrão instantâneo,2.11,0.0319
+2026-11,47620,4,Açúcar demerara,-0.95,0.0005
+2026-11,47621,4,Picanha,3.45,0.0416
+2026-11,47623,4,Peixe - filhote,2.87,0.0039
+2026-11,47624,4,Peixe - aruanã,1.23,0.0004
+2026-11,47627,4,Requeijão,0.01,0.0604
+2026-11,47628,4,Polpa de fruta (congelada),0.39,0.0137
+2026-11,47630,4,Suco em pó,0.7,0.0446
+2026-11,47631,4,Chá mate (erva mate),-0.55,0.0257
+2026-11,47632,4,Vinho,-3.46,0.0073
+2026-11,47633,4,Sorvete,0.49,0.0634
+2026-11,47634,4,Madeira e taco,-0.3,0.0122
+2026-11,47635,4,Sabão líquido,2.12,0.0059
+2026-11,47636,4,Limpador multiuso,0.65,0.0281
+2026-11,47637,4,Amaciante e alvejante,-0.49,0.1673
+2026-11,47638,4,Artigos de iluminação,-0.63,0.0465
+2026-11,47639,4,Utensílios para bebê,1.03,0.0141
+2026-11,47640,4,Videogame (console),-1.81,0.0029
+2026-11,47641,4,Computador pessoal,-0.17,0.2522
+2026-11,47642,4,Conserto de aparelho celular,0.3,0.0537
+2026-11,47643,4,Conserto de bicicleta,0.5,0.2227
+2026-11,47644,4,Bermuda/short masculino,0.38,0.1809
+2026-11,47645,4,Bermuda/short feminino,-0.06,0.0704
+2026-11,47646,4,Bermuda/short infantil,0.8,0.0494
+2026-11,47647,4,Mochila,0.27,0.009
+2026-11,47648,4,Sandália/chinelo,-0.01,0.1963
+2026-11,47649,4,Transporte por aplicativo,7.01,0.2951
+2026-11,47650,4,Integração transporte público,0,0.0513
+2026-11,47651,4,Hormonal,-0.15,0.1983
+2026-11,47652,4,Neurológico,-0.82,0.1334
+2026-11,47653,4,Óculos de grau,0.43,0.2402
+2026-11,47654,4,Cabeleireiro e barbeiro,1.01,1.123
+2026-11,47655,4,Sobrancelha,1.63,0.1122
+2026-11,47656,2,Recreação e fumo,0.79,3.9935
+2026-11,47657,4,Tratamento de animais (clínica),0.02,0.2707
+2026-11,47658,4,Casa noturna,-1.97,0.037
+2026-11,47659,4,Hospedagem,2.13,0.6589
+2026-11,47660,4,Pacote turístico,3.79,0.4935
+2026-11,47661,4,Serviço de higiene para animais,1.23,0.1476
+2026-11,47662,4,"Cinema, teatro e concertos",0.08,0.4958
+2026-11,47663,4,Pré-escola,0,0.3535
+2026-11,47664,4,Educação de jovens e adultos,0,0.0368
+2026-11,47665,4,Curso técnico,0,0.0291
+2026-11,47666,4,Livro didático,0,0.3635
+2026-11,47667,4,Livro não didático,-1.86,0.1063
+2026-11,47668,4,Plano de telefonia fixa,0,0.2034
+2026-11,47669,4,Plano de telefonia móvel,1.24,1.2789
+2026-11,47670,4,Tv por assinatura,0,0.3923
+2026-11,47671,4,Serviços de streaming,2.55,0.0773
+2026-11,47672,4,"Combo de telefonia, internet e tv por assinatura",0,1.4249
+2026-11,101448,4,Capa de filé,3.69,0.0364
+2026-11,101466,4,Peixe - curimatã,2.23,0.0007
+2026-11,101642,4,Produto para barba,0.83,0.1271
+2026-11,101644,4,Produto para pele,-3.81,0.4094
+2026-11,107608,4,Massa semipreparada,-0.48,0.1238
+2026-11,107609,4,Chocolate em barra e bombom,0.91,0.2483
+2026-11,107611,4,Chocolate e achocolatado em pó,0.26,0.1483
+2026-11,107615,4,Peixe - cação,-1.11,0.0055
+2026-11,107616,4,Peixe - merluza,1.35,0.0123
+2026-11,107617,4,Frango inteiro,0.13,0.3498
+2026-11,107618,4,Frango em pedaços,-0.24,0.5938
+2026-11,107619,4,Queijo,0.3,0.5589
+2026-11,107621,4,Refrigerante e água mineral,0.41,0.5395
+2026-11,107624,4,Sardinha em conserva,1.83,0.0477
+2026-11,107625,4,Salsicha em conserva,0.33,0.0013
+2026-11,107628,4,Milho-verde em conserva,1.21,0.0285
+2026-11,107630,4,Atum em conserva,1.12,0.0232
+2026-11,107633,4,Refrigerante e água mineral,0.71,0.1235
+2026-11,107638,4,Cimento,1.84,0.0274
+2026-11,107639,4,Tijolo,1.02,0.0244
+2026-11,107640,4,Material hidráulico,-1.09,0.0403
+2026-11,107641,4,Mão de obra,0.63,0.6373
+2026-11,107642,4,Areia,1.15,0.0138
+2026-11,107643,4,Pedras,1.54,0.0004
+2026-11,107645,4,Utensílios de plástico,-0.87,0.0083
+2026-11,107648,4,Conserto de televisor,1.18,0.0019
+2026-11,107649,4,Camisa/camiseta masculina,-0.79,0.6533
+2026-11,107650,4,Camisa/camiseta infantil,1.92,0.1773
+2026-11,107652,4,Bolsa,-0.53,0.0603
+2026-11,107653,4,Multa,0,0.0828
+2026-11,107654,4,Automóvel usado,-1.01,1.4342
+2026-11,107656,4,Aluguel de veículo,-5.81,0.0224
+2026-11,107657,4,Gás veicular,4.05,0.0648
+2026-11,107659,4,Oftalmológico,0.35,0.1177
+2026-11,107661,4,Produto para higiene bucal,0.01,0.291
+2026-11,107666,4,Alimento para animais,-0.17,0.3358
+2026-11,107668,4,Jogos de azar,0,0.4799
+2026-11,107671,4,Ensino fundamental,0,1.7276
+2026-11,107672,4,Ensino médio,0,0.4344
+2026-11,107673,4,Ensino superior,0,1.6618
+2026-11,107674,4,Pós-graduação,0,0.2215
+2026-11,107676,4,Revista,0.07,0.0328
+2026-11,107678,3,Cursos diversos,0.08,0.8048
+2026-11,107679,4,Curso preparatório,0,0.0714
+2026-11,107681,4,Curso de idioma,0,0.2889
+2026-11,107682,4,Curso de informática,-1.35,0.0013
+2026-11,107683,4,Autoescola,-1.07,0.0512
+2026-11,107688,4,Acesso à internet,2.3,0.3936
+2026-11,107702,4,Alimento infantil,0.06,0.0026
+2026-11,109463,4,Atomatado,0.63,0.1229
+2026-11,109464,3,Produtos óticos,0.43,0.2402

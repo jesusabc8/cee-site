@@ -1,0 +1,14 @@
+{
+  "serie": "copom_decisoes",
+  "fonte": "bcb-site",
+  "codigo": "API de conteúdo do BCB: /api/servico/sitebcb/historicotaxasjuros",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "resposta.json",
+      "url": "https://www.bcb.gov.br/api/servico/sitebcb/historicotaxasjuros",
+      "sha256": "2d85607d46b70f78f4123cb823913e7087655a2af7c6c58e8a60760309f9118e",
+      "bytes": 102986
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serie": "pib_usd",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 4192",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2014.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4192/dados?formato=json&dataInicial=01/01/2014&dataFinal=31/12/2018",
+      "sha256": "d45ba51c04f6dba4cdddfe33d1754c672da423ea6a9f68c7418f407c1ec0d5fc",
+      "bytes": 2401
+    },
+    {
+      "arquivo": "2019.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4192/dados?formato=json&dataInicial=01/01/2019&dataFinal=31/12/2023",
+      "sha256": "e9900da82bf9757eac9ea55e80b6bb98baf5ae889494a2473c81fca241a66765",
+      "bytes": 2401
+    },
+    {
+      "arquivo": "2024.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4192/dados?formato=json&dataInicial=01/01/2024&dataFinal=15/12/2026",
+      "sha256": "e5ec802bc39d317a139d60b963b58b77d87acc941dfb43182daffb453b12dc29",
+      "bytes": 1401
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_nao_comercializaveis",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 4448",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4448/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "be104af008e7326f310899e499e66b1f2eb899292821f86127fc89092b3d8f48",
+      "bytes": 2223
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4448/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "7c485f7b72e6793aa1e60de55958c274cbde8d9ba3cf6e2292e95f8d68003032",
+      "bytes": 2235
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4448/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "54780405dc1a412795bca52ca364623feb30d1f01f427d516b98a6c44570c175",
+      "bytes": 2189
+    }
+  ]
+}

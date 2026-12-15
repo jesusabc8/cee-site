@@ -1,0 +1,26 @@
+{
+  "serie": "pib_nominal_12m",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 4382",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "470468d4a489d3c731fd5c782e32ee62d1e03a9c5f94047aa7507315585cefc7",
+      "bytes": 2521
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "83a73e282fedcc055154de9cdeccde92bebad4d9a920f67a13b52672a8594990",
+      "bytes": 2521
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4382/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "27ac0d2702ade017697e01a7b1edae813af08fb02e5383218749ba416d6e37c2",
+      "bytes": 2527
+    }
+  ]
+}

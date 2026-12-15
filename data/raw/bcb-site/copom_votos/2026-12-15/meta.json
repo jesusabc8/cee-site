@@ -1,0 +1,15 @@
+{
+  "serie": "copom_votos",
+  "fonte": "bcb-site",
+  "codigo": "historico-votacoes-Copom.xlsx (sítio do BCB, página do Copom)",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "historico-votacoes-Copom.xlsx",
+      "url": "https://www.bcb.gov.br/content/controleinflacao/controleinflacao_docs/votacoes-copom/historico-votacoes-Copom.xlsx",
+      "sha256": "ee5867d3184aa1f959f5a8d9d32cdfe578e8e00df748895edccc1b56c22956f2",
+      "bytes": 798953,
+      "sha1": "8ff67c356d6567bde73d7037587e16063d9540bc"
+    }
+  ]
+}

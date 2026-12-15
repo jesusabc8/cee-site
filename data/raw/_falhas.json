@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "serie": "pobreza",
+    "data": "2026-12-15T10:14:51.212Z",
+    "erro": "Error: Falha ao baixar https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Sintese_de_Indicadores_Sociais_2025/Tabelas/ods/2_Distribuicao_Renda_ods.zip: TypeError: fetch failed"
+  },
+  {
+    "serie": "pesos_regionais",
+    "data": "2026-12-15T10:14:51.212Z",
+    "erro": "Error: Falha ao baixar https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Atualizacao_das_Estruturas_POF2017-2018/Pesos_Regionais_IPCA_e_INPC.zip: TypeError: fetch failed"
+  }
+]

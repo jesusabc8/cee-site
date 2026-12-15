@@ -1,0 +1,26 @@
+{
+  "serie": "ipca_administrados",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 4449",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4449/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "798c0aa3d10f47059e7320f004f649c2baf0e877c5016a58c2681da48755491f",
+      "bytes": 2228
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4449/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "911090f8194dc0f96b37ee4f94ec873f329df51ec9fd6fb193a8b0c73bac1782",
+      "bytes": 2232
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4449/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "68d7ab85672548f0afe1ed5ef52205b60805ef21373ea9a2fea20e42a0e09da5",
+      "bytes": 2199
+    }
+  ]
+}

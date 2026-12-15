@@ -1,0 +1,26 @@
+{
+  "serie": "nucleo_ms",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 4466",
+  "extraido_em": "2026-12-15T10:14:51.212Z",
+  "arquivos": [
+    {
+      "arquivo": "2012.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados?formato=json&dataInicial=01/01/2012&dataFinal=31/12/2016",
+      "sha256": "d579b99816d705c84973485108f7aaefa5552643f13f92851761805dc552c766",
+      "bytes": 2221
+    },
+    {
+      "arquivo": "2017.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados?formato=json&dataInicial=01/01/2017&dataFinal=31/12/2021",
+      "sha256": "bb32ad09e867cc30e565f26dbe2bfe2d39c2f566d509e8b0db5dc457777553c9",
+      "bytes": 2221
+    },
+    {
+      "arquivo": "2022.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4466/dados?formato=json&dataInicial=01/01/2022&dataFinal=15/12/2026",
+      "sha256": "66f181655c5abc9dfda669307457d748559a5ed6c9716bfb489b7e27ba40a98a",
+      "bytes": 2184
+    }
+  ]
+}
