@@ -27,8 +27,8 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=432",
-    "extraido_em": "2026-12-15T10:14:51.212Z",
-    "vintage_dir": "data/raw/bcb-sgs/selic_meta/2026-12-15",
+    "extraido_em": "2026-12-21T21:13:53.616Z",
+    "vintage_dir": "data/raw/bcb-sgs/selic_meta/2026-12-21",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -88,7 +88,7 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "e1c7bcc2d6c1b1ba4eb1b8b0197ae5d71f86ea7d9ae82aac49bca96536243bce"
+        "sha256": "69ec1a305997f940e8c042451a0721819ef57c402980b428b416120f449a6d4e"
       }
     ],
     "linhas": 180,
@@ -125,17 +125,17 @@
     "unidade": "% (variação no ano de referência)",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-15T10:14:51.212Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_ipca/2026-12-15",
+    "extraido_em": "2026-12-21T21:13:53.616Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_ipca/2026-12-21",
     "arquivos": [
       {
         "arquivo": "resposta.json",
-        "sha256": "8734b5878d3ab9e3234e8cc988b833cfa49a4afd5ea9cff342d7d0c18d9ddfbf"
+        "sha256": "fd9788e3227e9747223e4fb0494a3413c178a85926cf3ba5c0129d96533333ab"
       }
     ],
-    "linhas": 3705,
+    "linhas": 3730,
     "primeiro": "2024-01-02",
-    "ultimo": "2026-12-11",
+    "ultimo": "2026-12-18",
     "desatualizado": false,
     "falha": null
   }

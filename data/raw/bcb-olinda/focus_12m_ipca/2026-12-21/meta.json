@@ -1,0 +1,14 @@
+{
+  "serie": "focus_12m_ipca",
+  "fonte": "bcb-olinda",
+  "codigo": "Olinda Expectativas v1, ExpectativasMercadoInflacao12Meses, Indicador='IPCA', Suavizada='S', baseCalculo=0",
+  "extraido_em": "2026-12-21T21:13:53.616Z",
+  "arquivos": [
+    {
+      "arquivo": "resposta.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?$filter=Indicador%20eq%20'IPCA'%20and%20Suavizada%20eq%20'S'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2012-01-01'&$select=Data%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "6dc78de68f85eab42c5208254fc2e782817bce17cf43af2b3e5ca519c84ec5ea",
+      "bytes": 239529
+    }
+  ]
+}

@@ -3,33 +3,33 @@
   "d": 83.28,
   "d_periodo": "2026-10",
   "d_fonte": "BCB, SGS 13762 (DBGG, % do PIB)",
-  "r": 6.75,
-  "g": 1.43,
-  "s_estrela": 4.37,
+  "r": 6.63,
+  "g": 1.39,
+  "s_estrela": 4.31,
   "horizonte": [
     {
       "ano": 2027,
-      "selic": 13,
-      "ipca": 5.3188,
-      "juro_real": 7.29,
-      "pib": 0.7
+      "selic": 12.75,
+      "ipca": 5.3765,
+      "juro_real": 7,
+      "pib": 0.6
     },
     {
       "ano": 2028,
       "selic": 11,
-      "ipca": 4.02,
-      "juro_real": 6.71,
-      "pib": 1.585
+      "ipca": 4.0728,
+      "juro_real": 6.66,
+      "pib": 1.6
     },
     {
       "ano": 2029,
       "selic": 10.5,
       "ipca": 4,
       "juro_real": 6.25,
-      "pib": 2
+      "pib": 1.97
     }
   ],
-  "data_focus": "2026-12-11",
+  "data_focus": "2026-12-18",
   "primario_atual": -0.4,
   "primario_periodo": "2026-10",
   "primario_fonte": "BCB, SGS 5793 (NFSP primária 12 meses, sinal invertido)",
