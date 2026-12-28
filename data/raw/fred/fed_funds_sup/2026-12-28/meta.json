@@ -1,0 +1,14 @@
+{
+  "serie": "fed_funds_sup",
+  "fonte": "fred",
+  "codigo": "FRED DFEDTARU",
+  "extraido_em": "2026-12-28T22:51:58.307Z",
+  "arquivos": [
+    {
+      "arquivo": "DFEDTARU.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2012-01-01",
+      "sha256": "bc5d9363d264145e4ceb92d31843e4422779efa8fc8a92a7e0f86adc154daa81",
+      "bytes": 87642
+    }
+  ]
+}

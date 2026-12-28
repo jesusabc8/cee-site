@@ -1,0 +1,44 @@
+{
+  "serie": "focus_anual",
+  "fonte": "bcb-olinda",
+  "codigo": "Olinda Expectativas v1, ExpectativasMercadoAnuais, baseCalculo=0; Indicador ∈ {IPCA; Selic; PIB Total; Câmbio; Dívida bruta do governo geral; Dívida líquida do setor público; Resultado primário}",
+  "extraido_em": "2026-12-28T22:51:58.307Z",
+  "arquivos": [
+    {
+      "arquivo": "indicador-1.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'Selic'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "b969c984c8c4b9f4fd2f8b93718e7c147fad8642bc7903cf032d4f0326696f17",
+      "bytes": 43778
+    },
+    {
+      "arquivo": "indicador-2.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'PIB%20Total'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "fc59599aa818784e443041752279616db09b1f32fc1dfea3614973e46c956976",
+      "bytes": 44746
+    },
+    {
+      "arquivo": "indicador-3.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'C%C3%A2mbio'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "c0a4d0305f3a0dd462747c71a0233f99abbb7e8b3aaaea230e7e46de8060b673",
+      "bytes": 43950
+    },
+    {
+      "arquivo": "indicador-4.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'D%C3%ADvida%20bruta%20do%20governo%20geral'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "a4c7ed314906098db9d4c90c8a6da137942cbf6ae63e97864624e3dcf697b7bf",
+      "bytes": 106801
+    },
+    {
+      "arquivo": "indicador-5.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'D%C3%ADvida%20l%C3%ADquida%20do%20setor%20p%C3%BAblico'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "e54effb7956fb99950c240fc017cf01a6053e391deef75e347af09eaef4b3d3a",
+      "bytes": 109798
+    },
+    {
+      "arquivo": "indicador-6.json",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'Resultado%20prim%C3%A1rio'%20and%20baseCalculo%20eq%200%20and%20Data%20ge%20'2026-08-30'&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CnumeroRespondentes&$orderby=Data%20asc&$format=json&$top=50000",
+      "sha256": "7d6a1a281e546a3ee41444f9a3a910861dd2d5adb47fac5c920738d6264cd3cb",
+      "bytes": 97354
+    }
+  ]
+}

@@ -6,8 +6,8 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1178",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-sgs/selic_efetiva/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/selic_efetiva/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -67,12 +67,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "97964cf14eaf29aca91d1fdad270e20b68e8754cfe534c857c4e8da6704875fa"
+        "sha256": "a2f15ed8087ab8297c2f6bd4fe0cb9e6c32dfbc7455ba62d90ab706026e0511d"
       }
     ],
-    "linhas": 3758,
+    "linhas": 3763,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-28",
     "desatualizado": false,
     "falha": null
   },
@@ -872,8 +872,8 @@
     "unidade": "% a.a.",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_selic/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_selic/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -933,12 +933,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "e2172729da7d6be154603c2e290632f063a07b36a1d8e923226a0ea42d292a8c"
+        "sha256": "f48e98d1be81c75de05262cec110be7575e50df6113fbaa9911e57cf2b923460"
       }
     ],
-    "linhas": 51198,
+    "linhas": 51262,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -949,8 +949,8 @@
     "unidade": "% a.a.",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_selic_top5/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_selic_top5/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1010,12 +1010,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "268f894181514f98995045120b2589c68fb20a583da71b18433eb4a490084c44"
+        "sha256": "b0beff0a86d8dbedeaf9391b47e1d8ac34d9872d7b3e0a4ecb0065a0d60de259"
       }
     ],
-    "linhas": 51094,
+    "linhas": 51158,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -1026,8 +1026,8 @@
     "unidade": "conforme o indicador",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_anuais/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_anuais/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1087,12 +1087,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "36790c3b32f14cf7f685f68036606b37b9741547caf3d22aebc3bbf3ea70c140"
+        "sha256": "899b97b04a3d734f64a0d780de8a47ac4e857a9e155e83d65472011f1439c94f"
       }
     ],
-    "linhas": 75155,
+    "linhas": 75235,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -1103,8 +1103,8 @@
     "unidade": "% (variação no mês)",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_mensais/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_mensais/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1164,12 +1164,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "0601dbf95b0390c91ad3c1366f17fef5d9c681ff125b0995ccefd6213bea891f"
+        "sha256": "b2258de880d14bedbf26fd181a4f5cd00bbb55d5e5261ddf257280cea631731f"
       }
     ],
-    "linhas": 78046,
+    "linhas": 78146,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -1180,8 +1180,8 @@
     "unidade": "% (próximos 12 meses)",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_inflacao_12m/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_inflacao_12m/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1241,12 +1241,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "cd2d512f7e68919c8862b640173a9fdc15ffd52bdd9c790a5744b9e9019a9289"
+        "sha256": "d2afb0f938e5a95d9fd987b5a55700cdd8ba199c2dc61cb373753581d24c2dde"
       }
     ],
-    "linhas": 7516,
+    "linhas": 7524,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -1257,8 +1257,8 @@
     "unidade": "conforme o indicador",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_top5_anuais/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_top5_anuais/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1318,12 +1318,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "966892dc70731719bcf9a0bbdfe61274596694a4a7ca1b1e6015acb3eca99ab2"
+        "sha256": "0cdd71a6387741482642d9c913c532c657874f5055ba7f60bf3bf76187dd612a"
       }
     ],
-    "linhas": 37442,
+    "linhas": 37482,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -1334,8 +1334,8 @@
     "unidade": "% (variação no mês)",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www3.bcb.gov.br/expectativas2/#/consultaSeriesEstatisticas",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/bcb-olinda/focus_top5_mensais/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-olinda/focus_top5_mensais/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -1395,12 +1395,12 @@
       },
       {
         "arquivo": "2026.json",
-        "sha256": "396d564cc62e4877e94d5051c300db35cc622814585af1720f214367e0c9a2c7"
+        "sha256": "85663ddd6574c43044a0de1ac2c853644383df55d9659c1ea16ae33202814a60"
       }
     ],
-    "linhas": 77381,
+    "linhas": 77481,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -2094,8 +2094,8 @@
     "unidade": "% a.a.",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=20714",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/juros_credito/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/juros_credito/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2107,12 +2107,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "24b6068bd3eeb775198213ec5d380854f8c53103283ad4d899982f7f4c227789"
+        "sha256": "6461baf035314887ff7f5260be72ce96c64ff9eaf93f1dd234be4daf11d0ceac"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2123,8 +2123,8 @@
     "unidade": "% a.a.",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=20715",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/juros_pj/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/juros_pj/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2136,12 +2136,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "d979f40844f8a6ce70ac853970df71ee89dc01c6225e5303dc2eee67fe9af3e2"
+        "sha256": "7b6d3518a9f1912500012999f8a5c8a014134200b44e71504c0ffe3a3ae90cd6"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2152,8 +2152,8 @@
     "unidade": "% a.a.",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=20740",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/juros_pf_livres/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/juros_pf_livres/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2165,12 +2165,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "45c2768de03a80afb852f861b43b742357141f63ae50673b648414669184e321"
+        "sha256": "d6bbb3772bb97a72f5cc88de2e4e5665939cc3441205cea24da3dec9efe5da55"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2181,8 +2181,8 @@
     "unidade": "p.p.",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=20783",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/spread_credito/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/spread_credito/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2194,12 +2194,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "e4cc46d85ba699b17cc721bbad7bda7119814fd323c920d091ffff3414bc5e5b"
+        "sha256": "39c507eb70844695c2affb8f1ecba9aa823e7141b936d89a7ef73d1519e739a7"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2210,8 +2210,8 @@
     "unidade": "% a.a.",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=25351",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/icc/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/icc/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2013.json",
@@ -2223,12 +2223,12 @@
       },
       {
         "arquivo": "2023.json",
-        "sha256": "3ff84a0685a960f861a4b1518e7ab098317f7328a801f2f44dd308a891e0b82c"
+        "sha256": "3f56f922111ed58d06b1bb68ea7b0f833d009d4213cf1f4b69eb407b25498a16"
       }
     ],
-    "linhas": 166,
+    "linhas": 167,
     "primeiro": "2013-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2413,17 +2413,17 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://fred.stlouisfed.org/series/DFEDTARU",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/fred/fed_funds_sup/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/fred/fed_funds_sup/2026-12-28",
     "arquivos": [
       {
         "arquivo": "DFEDTARU.csv",
-        "sha256": "3bb1ce23dc75b8c86431c50e0cfef39af7ed0b33c89f627280ea39a367217e4e"
+        "sha256": "bc5d9363d264145e4ceb92d31843e4422779efa8fc8a92a7e0f86adc154daa81"
       }
     ],
-    "linhas": 5469,
+    "linhas": 5476,
     "primeiro": "2012-01-01",
-    "ultimo": "2026-12-21",
+    "ultimo": "2026-12-28",
     "desatualizado": false,
     "falha": null
   },
@@ -2434,17 +2434,17 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://fred.stlouisfed.org/series/DGS10",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/fred/ust10/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/fred/ust10/2026-12-28",
     "arquivos": [
       {
         "arquivo": "DGS10.csv",
-        "sha256": "a776777594e397b5e717f7ecf492c0eaf73b67a97c47a8ae2cd4fb1fa30571f9"
+        "sha256": "3855e85b6b6a86941853778f25f032049a26baf31ce6304cebdc7d0776a72c20"
       }
     ],
-    "linhas": 3742,
+    "linhas": 3746,
     "primeiro": "2012-01-03",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -2455,17 +2455,17 @@
     "unidade": "% a.a.",
     "frequencia": "diária",
     "url_publica": "https://fred.stlouisfed.org/series/DFII5",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/fred/tips5/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/fred/tips5/2026-12-28",
     "arquivos": [
       {
         "arquivo": "DFII5.csv",
-        "sha256": "5187b25da85c52e9f51a1f69a9540bc4e6dbc6d3c67f3358662fdb623581530c"
+        "sha256": "98ee4051eb4c1a16632b0ee5dc4878aed1907001d56f21cf2e29213b377fdde0"
       }
     ],
-    "linhas": 3742,
+    "linhas": 3746,
     "primeiro": "2012-01-03",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -2476,17 +2476,17 @@
     "unidade": "índice (jan./2006 = 100)",
     "frequencia": "diária",
     "url_publica": "https://fred.stlouisfed.org/series/DTWEXBGS",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/fred/dolar_global/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/fred/dolar_global/2026-12-28",
     "arquivos": [
       {
         "arquivo": "DTWEXBGS.csv",
-        "sha256": "dd981c6f2946c349c62f4e8a525b10ff801cd10bdb6ba59905c8d4a59ee539c5"
+        "sha256": "18abace90bb7182f81f2dca33c51a1ecc2e3a0b24f7985f38d35ddb31f716443"
       }
     ],
-    "linhas": 3727,
+    "linhas": 3731,
     "primeiro": "2012-01-03",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-24",
     "desatualizado": false,
     "falha": null
   },
@@ -2497,17 +2497,17 @@
     "unidade": "US$ por barril",
     "frequencia": "diária",
     "url_publica": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/fred/brent/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/fred/brent/2026-12-28",
     "arquivos": [
       {
         "arquivo": "DCOILBRENTEU.csv",
-        "sha256": "64cfc9566d3ca252685c2792c67e731ad017b7d40d66e98a6a5fc0d0252a240a"
+        "sha256": "13b5cc25c0b42e8cc7a29ab607b36e3051589c6926ba903f70379de79f87e761"
       }
     ],
-    "linhas": 3790,
+    "linhas": 3795,
     "primeiro": "2012-01-03",
-    "ultimo": "2026-12-15",
+    "ultimo": "2026-12-22",
     "desatualizado": false,
     "falha": null
   },
@@ -2518,17 +2518,17 @@
     "unidade": "% a.a. (base 252) e R$",
     "frequencia": "diária (dias úteis)",
     "url_publica": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
-    "vintage_dir": "data/raw/tesouro/tesouro_direto/2026-12-21",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/tesouro/tesouro_direto/2026-12-28",
     "arquivos": [
       {
         "arquivo": "precotaxatesourodireto.csv",
-        "sha256": "fd76dcdbdaaa5db7c9fb3cd5cc8714c5f08ac52a7b7db9fbd7c3c0c9fed651a6"
+        "sha256": "ded080860db0cdb979f701af62c458d7cb9116932a43eaac84cbcd5bc4369ac4"
       }
     ],
-    "linhas": 80026,
+    "linhas": 80104,
     "primeiro": "2012-01-02",
-    "ultimo": "2026-12-18",
+    "ultimo": "2026-12-23",
     "desatualizado": false,
     "falha": null
   },
@@ -2560,17 +2560,17 @@
     "unidade": "%",
     "frequencia": "mensal",
     "url_publica": "https://sidra.ibge.gov.br/tabela/3065",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/ibge-sidra/ipca15/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/ibge-sidra/ipca15/2026-12-28",
     "arquivos": [
       {
         "arquivo": "resposta.json",
-        "sha256": "ab6064e81449f3b1f2f0aa4017bd198118caf17918c52dd7e9f62d192aa1051f"
+        "sha256": "f50edac4a09755b77f8abc671ff627cd6600727168ffd8b1af807712b6747f9e"
       }
     ],
-    "linhas": 179,
+    "linhas": 180,
     "primeiro": "2012-01",
-    "ultimo": "2026-11",
+    "ultimo": "2026-12",
     "desatualizado": false,
     "falha": null
   },
@@ -2815,8 +2815,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1788",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/base_restrita/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/base_restrita/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2828,12 +2828,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "4bee514016ea9d7bf63d692a732bd5b8f580164b816c60aebb25303c46ff24a2"
+        "sha256": "54ae43579d5fa7c92a9bbcc70e8f0a80a82a65c4e570a92306f41289cce02dd2"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2844,8 +2844,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1786",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/papel_moeda_circulacao/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/papel_moeda_circulacao/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2857,12 +2857,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "c741cea62dc40b07007f228554853dc1ad4c5795b2b7fe29b2a4659aefa7f3df"
+        "sha256": "62bf089b8072b30cae68b41555b80f3be61c1c82267fed06dfe0d2577cf5752c"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2873,8 +2873,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1787",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/reservas_bancarias/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/reservas_bancarias/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2886,12 +2886,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "f8708087195cb05a551487d6abe9785c73b8185e95ceb6f90aadfea970bd458c"
+        "sha256": "848ce0f46d2078a6d91b29d736a0af5a5cd07b890308a9f83493062e92a63033"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2902,8 +2902,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1833",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/base_ampliada/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/base_ampliada/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2915,12 +2915,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "d58294490dbd8f26d4fb8272edb6dd2464cd5c925bcd5b9e68f9c74a7fae94de"
+        "sha256": "0d87529bac101a0e080aa4ebd27684cf983ba72b33f6b91c0ea9db53aa28e85e"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2931,8 +2931,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=1828",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/bma_compulsorio/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/bma_compulsorio/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2012.json",
@@ -2944,12 +2944,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "dee72413557c3de9579c4fef84815c2e30c406495b34c9fe941354449bfb8ec0"
+        "sha256": "40c918af4203c146b9d3f94aad40b0ce56ba985f73b1777770563673f1f4bca8"
       }
     ],
-    "linhas": 178,
+    "linhas": 179,
     "primeiro": "2012-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2960,8 +2960,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27789",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/pmpp/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/pmpp/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -2981,12 +2981,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "505b14d73e96951bdc04f229115df17f885defa7882103a9756bd052f1cd09e0"
+        "sha256": "c8b43a1915b873cec539b6de847174f5039945c07a40eb1083198af42e744562"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -2997,8 +2997,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27790",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/depositos_vista/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/depositos_vista/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -3018,12 +3018,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "a1c7ee9d55dc61bf0f29ffdf955c3060a6a358aa23dd85d76b4974b4d099ddf9"
+        "sha256": "7bcb542db113913f27636c13baf060f1cb0475fb13220d10f71248c9ae4471f0"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -3034,8 +3034,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27791",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/m1/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/m1/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -3055,12 +3055,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "2b505cd2b485e08241e64925f2c22a98945bb556badc97f374d694d3bcd59ace"
+        "sha256": "a704cd370ee4a17d7f04c40845a72d067ce3aea03a68afa55f226e39af9390df"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -3071,8 +3071,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27810",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/m2/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/m2/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -3092,12 +3092,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "d4fe859193caa0c6530a97eca7c1924c4e4b4d0923131425bec475fd0a9f5eeb"
+        "sha256": "e371579c9e0e0d2131e3ed7d916fe395cb967630ddb1d69e4c2e8e520140233c"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -3108,8 +3108,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27813",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/m3/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/m3/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -3129,12 +3129,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "b7a5050c66095388b8b00b32b137e6b1e2c895c335629a2b1440a0444316d7f1"
+        "sha256": "2fca3a142a0a5cdb6c8d24eb50a0cb0538d9efa70cbe3cc83000c9b0f664a823"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   },
@@ -3145,8 +3145,8 @@
     "unidade": "R$ mil",
     "frequencia": "mensal",
     "url_publica": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=27815",
-    "extraido_em": "2026-12-01T02:51:46.427Z",
-    "vintage_dir": "data/raw/bcb-sgs/m4/2026-12-01",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
+    "vintage_dir": "data/raw/bcb-sgs/m4/2026-12-28",
     "arquivos": [
       {
         "arquivo": "2002.json",
@@ -3166,12 +3166,12 @@
       },
       {
         "arquivo": "2022.json",
-        "sha256": "77c9524bd3af782fef3bc3e934673fd56e6a090bdad1c9f4b628672f05315f84"
+        "sha256": "bb53bcf98d7174ad9b37000792f9e0011f22d31f0d8b0f482523c45bde3a78e5"
       }
     ],
-    "linhas": 298,
+    "linhas": 299,
     "primeiro": "2002-01",
-    "ultimo": "2026-10",
+    "ultimo": "2026-11",
     "desatualizado": false,
     "falha": null
   }

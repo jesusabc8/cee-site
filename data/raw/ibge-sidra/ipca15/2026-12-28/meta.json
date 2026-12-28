@@ -1,0 +1,14 @@
+{
+  "serie": "ipca15",
+  "fonte": "ibge-sidra",
+  "codigo": "SIDRA 3065, variáveis 355 e 1120 (Brasil)",
+  "extraido_em": "2026-12-28T22:51:58.307Z",
+  "arquivos": [
+    {
+      "arquivo": "resposta.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/3065/periodos/201201-209912/variaveis/355%7C1120?localidades=N1%5Ball%5D",
+      "sha256": "f50edac4a09755b77f8abc671ff627cd6600727168ffd8b1af807712b6747f9e",
+      "bytes": 6207
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "serie": "icc",
+  "fonte": "bcb-sgs",
+  "codigo": "SGS 25351",
+  "extraido_em": "2026-12-28T22:51:58.307Z",
+  "arquivos": [
+    {
+      "arquivo": "2013.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25351/dados?formato=json&dataInicial=01/01/2013&dataFinal=31/12/2017",
+      "sha256": "4d0118ddfea64e3cc5013ea158ff3455abc271e1a70b81757e9ff535fc5975ca",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2018.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25351/dados?formato=json&dataInicial=01/01/2018&dataFinal=31/12/2022",
+      "sha256": "99753bcbbccd2412021ea64fa3fe7e3a314057663f8b96fab45285aa03837753",
+      "bytes": 2281
+    },
+    {
+      "arquivo": "2023.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.25351/dados?formato=json&dataInicial=01/01/2023&dataFinal=28/12/2026",
+      "sha256": "3f56f922111ed58d06b1bb68ea7b0f833d009d4213cf1f4b69eb407b25498a16",
+      "bytes": 1787
+    }
+  ]
+}

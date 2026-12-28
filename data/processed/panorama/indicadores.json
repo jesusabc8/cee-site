@@ -207,7 +207,7 @@
     "valor": 13.75,
     "unidade": "% a.a.",
     "descricao": "Definida pelo Copom",
-    "referencia": "2026-12-21",
+    "referencia": "2026-12-28",
     "tipo_ref": "dia",
     "variacao": "■",
     "spark": [
@@ -335,7 +335,7 @@
     "ancora": "grafico-juros",
     "fonte": "Banco Central do Brasil",
     "serie": "SGS 432",
-    "extraido_em": "2026-12-21T21:13:53.616Z",
+    "extraido_em": "2026-12-28T22:51:58.307Z",
     "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=432",
     "desatualizado": false
   },
